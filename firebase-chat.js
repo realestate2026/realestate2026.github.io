@@ -15,13 +15,15 @@ import {
 // 1) Replace this object with your Firebase Web App config.
 // Firebase Console → Project Settings → General → Your apps → Web app → SDK setup and configuration.
 const firebaseConfig = {
-  apiKey: "PASTE_YOUR_WEB_API_KEY_HERE",
+  apiKey: "AIzaSyDfX2PUVRp893_K947xcbl_1LuBM3y9ERI",
   authDomain: "real-estate-910b2.firebaseapp.com",
   projectId: "real-estate-910b2",
-  storageBucket: "real-estate-910b2.appspot.com",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID_HERE",
-  appId: "PASTE_YOUR_WEB_APP_ID_HERE"
+  storageBucket: "real-estate-910b2.firebasestorage.app",
+  messagingSenderId: "799623362978",
+  appId: "1:799623362978:web:54a5d035cad82f84a61afb",
+  measurementId: "G-J67101VRMC"
 };
+
 
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
