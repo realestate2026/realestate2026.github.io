@@ -116,10 +116,33 @@
     </section>
   </main>
 
-  <button class="ai-button" title="AI Assistant">AI</button>
+  <button id="aiButton" class="ai-button" title="AI Assistant">AI</button>
+
+  <section id="aiChatWindow" class="ai-chat-window" aria-label="AI Assistant chat">
+    <div class="ai-chat-header">
+      <div>
+        <strong>AI Real Estate Assistant</strong>
+        <span>Powered by your local LLM</span>
+      </div>
+      <button id="aiCloseButton" class="ai-close-button" aria-label="Close chat">×</button>
+    </div>
+
+    <div id="aiMessages" class="ai-messages">
+      <div class="ai-message assistant">
+        Hi! I can help you search for homes, compare neighborhoods, estimate budgets, or answer real estate questions.
+      </div>
+    </div>
+
+    <form id="aiChatForm" class="ai-chat-form">
+      <textarea id="aiPromptInput" placeholder="Ask about homes, prices, neighborhoods..." rows="1"></textarea>
+      <button id="aiSendButton" type="submit">Send</button>
+    </form>
+  </section>
 
   <footer>
     <p>© 2026 RealtorPro. All rights reserved.</p>
   </footer>
+
+  <script type="module" src="firebase-chat.js"></script>
 </body>
 </html>
