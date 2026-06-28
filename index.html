@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RealtorPro | Find Your Next Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="logo">Realtor<span>Pro</span></div>
+      <div class="nav-links">
+        <a href="#properties">Properties</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Trusted Real Estate Guidance</p>
+        <h1>Find a home that fits your life.</h1>
+        <p class="hero-text">
+          Browse beautiful homes, compare neighborhoods, and connect with a local real estate expert.
+        </p>
+        <div class="hero-actions">
+          <a href="#properties" class="btn primary">View Properties</a>
+          <a href="#contact" class="btn secondary">Contact Agent</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="search-card">
+      <input type="text" placeholder="City, neighborhood, or ZIP" />
+      <select>
+        <option>Property Type</option>
+        <option>House</option>
+        <option>Condo</option>
+        <option>Townhome</option>
+      </select>
+      <select>
+        <option>Budget</option>
+        <option>$200k - $350k</option>
+        <option>$350k - $500k</option>
+        <option>$500k+</option>
+      </select>
+      <button>Search</button>
+    </section>
+
+    <section id="properties" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Listings</p>
+        <h2>Homes you may love</h2>
+      </div>
+
+      <div class="property-grid">
+        <article class="property-card">
+          <div class="property-image img-1"></div>
+          <div class="property-info">
+            <h3>Modern Family Home</h3>
+            <p>Corpus Christi, TX</p>
+            <div class="details">4 Beds · 3 Baths · 2,450 sqft</div>
+            <strong>$485,000</strong>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <div class="property-image img-2"></div>
+          <div class="property-info">
+            <h3>Luxury Coastal Condo</h3>
+            <p>North Beach, TX</p>
+            <div class="details">2 Beds · 2 Baths · 1,320 sqft</div>
+            <strong>$365,000</strong>
+          </div>
+        </article>
+
+        <article class="property-card">
+          <div class="property-image img-3"></div>
+          <div class="property-info">
+            <h3>Quiet Suburban Retreat</h3>
+            <p>Calallen, TX</p>
+            <div class="details">3 Beds · 2 Baths · 1,890 sqft</div>
+            <strong>$329,000</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div>
+        <p class="eyebrow">What We Do</p>
+        <h2>Real estate support from search to closing.</h2>
+      </div>
+      <div class="service-grid">
+        <div class="service-box"><h3>Buy</h3><p>Find properties that match your budget, location, and lifestyle.</p></div>
+        <div class="service-box"><h3>Sell</h3><p>Market your home with strong pricing, staging, and digital exposure.</p></div>
+        <div class="service-box"><h3>Invest</h3><p>Identify rental and investment opportunities with better long-term value.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Get Started</p>
+        <h2>Talk to a local agent today.</h2>
+        <p>Send a message and we will help you find the right property.</p>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Your name" />
+        <input type="email" placeholder="Email address" />
+        <textarea placeholder="What type of home are you looking for?"></textarea>
+        <button type="button">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <button class="ai-button" title="AI Assistant">AI</button>
+
+  <footer>
+    <p>© 2026 RealtorPro. All rights reserved.</p>
+  </footer>
+</body>
+</html>
